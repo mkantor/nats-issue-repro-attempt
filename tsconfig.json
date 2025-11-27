@@ -1,6 +1,6 @@
 {
   "compilerOptions": {
-    "module": "nodenext",
+    "module": "node16",
     "outDir": "dist",
     "rootDir": "src",
     "strict": true,

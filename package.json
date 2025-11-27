@@ -8,5 +8,8 @@
   },
   "devDependencies": {
     "typescript": "latest"
+  },
+  "dependencies": {
+    "@nats-io/transport-node": "3.2.0"
   }
 }
